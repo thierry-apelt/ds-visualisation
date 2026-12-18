@@ -134,3 +134,6 @@ dmypy.json
 
 # Mac Stuff
 .DS_Store
+
+# Generated data export (recreate by running 3_Fetching_the_data.ipynb)
+data/kaggle_survey.csv
